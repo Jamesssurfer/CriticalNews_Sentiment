@@ -174,9 +174,9 @@ Link to the full story in the comments section. - Facebook</a></li>
 
         <div class="panel-right">
           <span class="label chart-label">Composite score, last 24 runs (~4 days)</span>
-          <canvas class="trend-chart" id="chart-4h-52602" height="190"></canvas>
+          <canvas class="trend-chart" id="chart-4h-40343" height="190"></canvas>
           <script>
-            new Chart(document.getElementById("chart-4h-52602"), {
+            new Chart(document.getElementById("chart-4h-40343"), {
               type: "line",
               data: {
                 labels: ["12-24 11h", "12-24 18h", "12-25 00h", "12-25 05h", "12-25 15h", "12-25 21h", "12-26 05h", "12-26 14h", "12-26 20h", "12-26 23h", "12-27 05h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 22h", "12-30 06h", "12-30 16h", "12-30 21h", "12-31 06h", "12-31 16h", "01-01 01h"],
@@ -220,15 +220,15 @@ Link to the full story in the comments section. - Facebook</a></li>
           </script>
 
           <span class="label chart-label">Daily composite score, last 30 days</span>
-          <canvas class="trend-chart" id="chart-daily-52602" height="190"></canvas>
+          <canvas class="trend-chart" id="chart-daily-40343" height="190"></canvas>
           <script>
-            new Chart(document.getElementById("chart-daily-52602"), {
+            new Chart(document.getElementById("chart-daily-40343"), {
               type: "line",
               data: {
-                labels: ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
+                labels: ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
                 datasets: [
                   {
-                    data: [15.266, 18.395, 14.105, 17.892, 17.541, 18.015, 14.937, 16.434, 17.693, 23.474, 18.505, 17.39, 17.935, 12.533, 18.844, 17.29, 10.339, 16.83, 18.86, 19.723, 13.344, 17.608, 17.53, 17.924, 18.472, 19.201, 20.373, 20.912, 21.59, 20.817],
+                    data: [14.105, 17.892, 17.541, 18.015, 14.937, 16.434, 17.693, 23.474, 18.505, 17.39, 17.935, 12.533, 18.844, 17.29, 10.339, 16.83, 18.86, 19.723, 13.344, 17.608, 17.53, 17.924, 18.472, 19.201, 20.373, 20.912, 21.59, 20.817, 16.249, 18.013],
                     borderColor: "#C1524B",
                     borderWidth: 1.5,
                     pointRadius: 2,
@@ -269,24 +269,24 @@ Link to the full story in the comments section. - Facebook</a></li>
       </div>
 
       <div class="px-full">
-        <div class="signal signal-quiet"><div class="signal-head"><span class="badge">No signal</span><span class="muted small">as of 2026-12-30 &middot; 5-day windows, normal range = 1 std dev of own history</span></div><div class="signal-body mono"><div>At least one series is inside its normal 5-day range.</div><div>Composite 5-day change +3.21 (normal range ±3.29) &middot; DXY 5-day change +0.84% (normal range ±0.58%)</div><div>Expected sign +1 (DXY rises with the score) &middot; Realized correlation +0.20 (realized sign +)</div><div>Brent (context) 5-day change: -0.4%</div></div></div>
+        <div class="signal signal-quiet"><div class="signal-head"><span class="badge">No signal</span><span class="muted small">as of 2026-12-31 &middot; 5-day windows, normal range = 1 std dev of own history</span></div><div class="signal-body mono"><div>At least one series is inside its normal 5-day range.</div><div>Composite 5-day change -1.28 (normal range ±3.27) &middot; DXY 5-day change +1.01% (normal range ±0.58%)</div><div>Expected sign +1 (DXY rises with the score) &middot; Realized correlation -0.37 (realized sign -)</div><div>Brent (context) 5-day change: -0.4%</div></div></div>
         <span class="label chart-label">Daily composite vs DXY and Brent (context), last 30 days</span>
-        <div class="px-wrap"><canvas class="px-canvas" id="chart-px-52602"></canvas></div>
+        <div class="px-wrap"><canvas class="px-canvas" id="chart-px-40343"></canvas></div>
         <script>
 (function () {
-  var rollFlags = [false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false];
-  var raws = [null, [104.72, 104.84, 105.04, 104.9, null, null, 104.64, 104.74, 104.65, 105.67, 105.51, null, null, 105.92, 105.72, 106.62, 106.05, 106.29, null, null, 106.16, 106.11, 106.37, 106.06, null, null, null, 106.4, 106.81, 107.0], [94.79, 95.33, 92.94, 91.63, null, null, 89.89, 90.75, 89.7, 90.18, 84.77, null, null, 84.78, 83.17, 86.18, 89.66, 90.02, null, null, 90.61, 93.9, 90.65, 90.8, null, null, null, 90.15, 89.37, 87.03]];
+  var rollFlags = [false, false, false, false, false, false, false, false, true, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+  var raws = [null, [105.04, 104.9, null, null, 104.64, 104.74, 104.65, 105.67, 105.51, null, null, 105.92, 105.72, 106.62, 106.05, 106.29, null, null, 106.16, 106.11, 106.37, 106.06, null, null, null, 106.4, 106.81, 107.0, 107.447, null], [92.94, 91.63, null, null, 89.89, 90.75, 89.7, 90.18, 84.77, null, null, 84.78, 83.17, 86.18, 89.66, 90.02, null, null, 90.61, 93.9, 90.65, 90.8, null, null, null, 90.15, 89.37, 87.03, 90.26, null]];
   var units = ["", "%", "%"];
-  new Chart(document.getElementById("chart-px-52602"), {
+  new Chart(document.getElementById("chart-px-40343"), {
     type: "line",
     data: {
-      labels: ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
+      labels: ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
       datasets: [
-        { label: "Composite", data: [15.266, 18.395, 14.105, 17.892, 17.541, 18.015, 14.937, 16.434, 17.693, 23.474, 18.505, 17.39, 17.935, 12.533, 18.844, 17.29, 10.339, 16.83, 18.86, 19.723, 13.344, 17.608, 17.53, 17.924, 18.472, 19.201, 20.373, 20.912, 21.59, 20.817], yAxisID: "yScore", borderColor: "#C1524B",
+        { label: "Composite", data: [14.105, 17.892, 17.541, 18.015, 14.937, 16.434, 17.693, 23.474, 18.505, 17.39, 17.935, 12.533, 18.844, 17.29, 10.339, 16.83, 18.86, 19.723, 13.344, 17.608, 17.53, 17.924, 18.472, 19.201, 20.373, 20.912, 21.59, 20.817, 16.249, 18.013], yAxisID: "yScore", borderColor: "#C1524B",
           backgroundColor: "#C1524B", borderWidth: 1.5, pointRadius: 2, tension: 0.15, fill: false },
-        { label: "DXY", data: [0.0, 0.115, 0.306, 0.172, null, null, -0.076, 0.019, -0.067, 0.907, 0.754, null, null, 1.146, 0.955, 1.814, 1.27, 1.499, null, null, 1.375, 1.327, 1.576, 1.28, null, null, null, 1.604, 1.996, 2.177], yAxisID: "yPrice", borderColor: "#E7E5DE",
+        { label: "DXY", data: [0.0, -0.133, null, null, -0.381, -0.286, -0.371, 0.6, 0.447, null, null, 0.838, 0.647, 1.504, 0.962, 1.19, null, null, 1.066, 1.019, 1.266, 0.971, null, null, null, 1.295, 1.685, 1.866, 2.292, null], yAxisID: "yPrice", borderColor: "#E7E5DE",
           backgroundColor: "#E7E5DE", borderWidth: 1.5, pointRadius: 2, tension: 0.15, spanGaps: true, fill: false },
-        { label: "Brent (context)", data: [0.0, 0.57, -1.952, -3.334, null, null, -5.169, -4.262, -5.37, -4.863, -10.571, null, null, -10.56, -12.259, -9.083, -5.412, -5.032, null, null, -4.41, -0.939, -4.368, -4.209, null, null, null, -4.895, -5.718, -8.187], yAxisID: "yCtx", borderColor: "#7FB069",
+        { label: "Brent (context)", data: [0.0, -1.41, null, null, -3.282, -2.356, -3.486, -2.97, -8.791, null, null, -8.78, -10.512, -7.274, -3.529, -3.142, null, null, -2.507, 1.033, -2.464, -2.303, null, null, null, -3.002, -3.841, -6.359, -2.884, null], yAxisID: "yCtx", borderColor: "#7FB069",
           backgroundColor: "#7FB069", borderWidth: 1.5, borderDash: [5, 3], pointRadius: 2, tension: 0.15,
           spanGaps: true, fill: false },
       ]
@@ -387,9 +387,9 @@ Link to the full story in the comments section. - Facebook</a></li>
 
         <div class="panel-right">
           <span class="label chart-label">Composite score, last 24 runs (~4 days)</span>
-          <canvas class="trend-chart" id="chart-4h-1414" height="190"></canvas>
+          <canvas class="trend-chart" id="chart-4h-69621" height="190"></canvas>
           <script>
-            new Chart(document.getElementById("chart-4h-1414"), {
+            new Chart(document.getElementById("chart-4h-69621"), {
               type: "line",
               data: {
                 labels: ["12-24 11h", "12-24 18h", "12-25 00h", "12-25 05h", "12-25 15h", "12-25 21h", "12-26 05h", "12-26 14h", "12-26 20h", "12-26 23h", "12-27 05h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 22h", "12-30 06h", "12-30 16h", "12-30 21h", "12-31 06h", "12-31 16h", "01-01 01h"],
@@ -433,15 +433,15 @@ Link to the full story in the comments section. - Facebook</a></li>
           </script>
 
           <span class="label chart-label">Daily composite score, last 30 days</span>
-          <canvas class="trend-chart" id="chart-daily-1414" height="190"></canvas>
+          <canvas class="trend-chart" id="chart-daily-69621" height="190"></canvas>
           <script>
-            new Chart(document.getElementById("chart-daily-1414"), {
+            new Chart(document.getElementById("chart-daily-69621"), {
               type: "line",
               data: {
-                labels: ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
+                labels: ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
                 datasets: [
                   {
-                    data: [-9.286, -10.328, -9.258, -11.774, -10.202, -12.851, -12.141, -13.7, -12.108, -5.948, -6.223, -5.654, -6.444, -12.838, -7.043, -10.894, -10.818, -13.122, -12.966, -12.44, -12.304, -12.334, -13.386, -14.44, -13.221, -12.526, -9.182, -12.358, -10.03, -9.182],
+                    data: [-9.258, -11.774, -10.202, -12.851, -12.141, -13.7, -12.108, -5.948, -6.223, -5.654, -6.444, -12.838, -7.043, -10.894, -10.818, -13.122, -12.966, -12.44, -12.304, -12.334, -13.386, -14.44, -13.221, -12.526, -9.182, -12.358, -10.03, -9.182, -12.274, -11.519],
                     borderColor: "#4C8CA8",
                     borderWidth: 1.5,
                     pointRadius: 2,
@@ -482,24 +482,24 @@ Link to the full story in the comments section. - Facebook</a></li>
       </div>
 
       <div class="px-full">
-        <div class="signal signal-diverging"><div class="signal-head"><span class="badge">Diverging</span><span class="muted small">as of 2026-12-30 &middot; 5-day windows, normal range = 1 std dev of own history</span></div><div class="signal-body mono"><div>Score and DXY both moved beyond their normal 5-day range, against the expected direction. A mismatch, not a forecast -- news can trail price.</div><div>Composite 5-day change +3.15 (normal range ±2.96) &middot; DXY 5-day change +0.84% (normal range ±0.58%)</div><div>Expected sign -1 (DXY falls as the score) &middot; Realized correlation +0.43 (realized sign +)</div><div>10Y yield change (regime) 5-day change: +17.2bp</div><div>Regime: Hawkish regime (DXY up, 10Y yield up)</div></div></div>
+        <div class="signal signal-quiet"><div class="signal-head"><span class="badge">No signal</span><span class="muted small">as of 2026-12-31 &middot; 5-day windows, normal range = 1 std dev of own history</span></div><div class="signal-body mono"><div>At least one series is inside its normal 5-day range.</div><div>Composite 5-day change +1.11 (normal range ±2.94) &middot; DXY 5-day change +1.01% (normal range ±0.58%)</div><div>Expected sign -1 (DXY falls as the score) &middot; Realized correlation +0.20 (realized sign +)</div><div>10Y yield change (regime) 5-day change: +17.2bp</div><div>Regime: Hawkish regime (DXY up, 10Y yield up)</div></div></div>
         <span class="label chart-label">Daily composite vs DXY and 10Y yield change (regime), last 30 days</span>
-        <div class="px-wrap"><canvas class="px-canvas" id="chart-px-1414"></canvas></div>
+        <div class="px-wrap"><canvas class="px-canvas" id="chart-px-69621"></canvas></div>
         <script>
 (function () {
   var rollFlags = [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
-  var raws = [null, [104.72, 104.84, 105.04, 104.9, null, null, 104.64, 104.74, 104.65, 105.67, 105.51, null, null, 105.92, 105.72, 106.62, 106.05, 106.29, null, null, 106.16, 106.11, 106.37, 106.06, null, null, null, 106.4, 106.81, 107.0], [5.054, 5.076, 5.076, 5.022, null, null, 5.004, 5.004, 4.937, 4.929, 4.883, null, null, 4.859, 4.839, 4.895, 4.971, 4.979, null, null, 5.01, 5.011, 5.028, 5.028, null, null, null, 5.036, 5.064, 5.056]];
+  var raws = [null, [105.04, 104.9, null, null, 104.64, 104.74, 104.65, 105.67, 105.51, null, null, 105.92, 105.72, 106.62, 106.05, 106.29, null, null, 106.16, 106.11, 106.37, 106.06, null, null, null, 106.4, 106.81, 107.0, 107.447, null], [5.076, 5.022, null, null, 5.004, 5.004, 4.937, 4.929, 4.883, null, null, 4.859, 4.839, 4.895, 4.971, 4.979, null, null, 5.01, 5.011, 5.028, 5.028, null, null, null, 5.036, 5.064, 5.056, 5.2, null]];
   var units = ["", "%", "bp"];
-  new Chart(document.getElementById("chart-px-1414"), {
+  new Chart(document.getElementById("chart-px-69621"), {
     type: "line",
     data: {
-      labels: ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
+      labels: ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
       datasets: [
-        { label: "Composite", data: [-9.286, -10.328, -9.258, -11.774, -10.202, -12.851, -12.141, -13.7, -12.108, -5.948, -6.223, -5.654, -6.444, -12.838, -7.043, -10.894, -10.818, -13.122, -12.966, -12.44, -12.304, -12.334, -13.386, -14.44, -13.221, -12.526, -9.182, -12.358, -10.03, -9.182], yAxisID: "yScore", borderColor: "#4C8CA8",
+        { label: "Composite", data: [-9.258, -11.774, -10.202, -12.851, -12.141, -13.7, -12.108, -5.948, -6.223, -5.654, -6.444, -12.838, -7.043, -10.894, -10.818, -13.122, -12.966, -12.44, -12.304, -12.334, -13.386, -14.44, -13.221, -12.526, -9.182, -12.358, -10.03, -9.182, -12.274, -11.519], yAxisID: "yScore", borderColor: "#4C8CA8",
           backgroundColor: "#4C8CA8", borderWidth: 1.5, pointRadius: 2, tension: 0.15, fill: false },
-        { label: "DXY", data: [0.0, 0.115, 0.306, 0.172, null, null, -0.076, 0.019, -0.067, 0.907, 0.754, null, null, 1.146, 0.955, 1.814, 1.27, 1.499, null, null, 1.375, 1.327, 1.576, 1.28, null, null, null, 1.604, 1.996, 2.177], yAxisID: "yPrice", borderColor: "#E7E5DE",
+        { label: "DXY", data: [0.0, -0.133, null, null, -0.381, -0.286, -0.371, 0.6, 0.447, null, null, 0.838, 0.647, 1.504, 0.962, 1.19, null, null, 1.066, 1.019, 1.266, 0.971, null, null, null, 1.295, 1.685, 1.866, 2.292, null], yAxisID: "yPrice", borderColor: "#E7E5DE",
           backgroundColor: "#E7E5DE", borderWidth: 1.5, pointRadius: 2, tension: 0.15, spanGaps: true, fill: false },
-        { label: "10Y yield change (regime)", data: [0.0, 2.2, 2.2, -3.2, null, null, -5.0, -5.0, -11.7, -12.5, -17.1, null, null, -19.5, -21.5, -15.9, -8.3, -7.5, null, null, -4.4, -4.3, -2.6, -2.6, null, null, null, -1.8, 1.0, 0.2], yAxisID: "yCtx", borderColor: "#B48EAD",
+        { label: "10Y yield change (regime)", data: [0.0, -5.4, null, null, -7.2, -7.2, -13.9, -14.7, -19.3, null, null, -21.7, -23.7, -18.1, -10.5, -9.7, null, null, -6.6, -6.5, -4.8, -4.8, null, null, null, -4.0, -1.2, -2.0, 12.4, null], yAxisID: "yCtx", borderColor: "#B48EAD",
           backgroundColor: "#B48EAD", borderWidth: 1.5, borderDash: [5, 3], pointRadius: 2, tension: 0.15,
           spanGaps: true, fill: false },
       ]
@@ -600,9 +600,9 @@ Link to the full story in the comments section. - Facebook</a></li>
 
         <div class="panel-right">
           <span class="label chart-label">Composite score, last 24 runs (~4 days)</span>
-          <canvas class="trend-chart" id="chart-4h-44779" height="190"></canvas>
+          <canvas class="trend-chart" id="chart-4h-3249" height="190"></canvas>
           <script>
-            new Chart(document.getElementById("chart-4h-44779"), {
+            new Chart(document.getElementById("chart-4h-3249"), {
               type: "line",
               data: {
                 labels: ["12-24 11h", "12-24 18h", "12-25 00h", "12-25 05h", "12-25 15h", "12-25 21h", "12-26 05h", "12-26 14h", "12-26 20h", "12-26 23h", "12-27 05h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 22h", "12-30 06h", "12-30 16h", "12-30 21h", "12-31 06h", "12-31 16h", "01-01 01h"],
@@ -646,15 +646,15 @@ Link to the full story in the comments section. - Facebook</a></li>
           </script>
 
           <span class="label chart-label">Daily composite score, last 30 days</span>
-          <canvas class="trend-chart" id="chart-daily-44779" height="190"></canvas>
+          <canvas class="trend-chart" id="chart-daily-3249" height="190"></canvas>
           <script>
-            new Chart(document.getElementById("chart-daily-44779"), {
+            new Chart(document.getElementById("chart-daily-3249"), {
               type: "line",
               data: {
-                labels: ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
+                labels: ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
                 datasets: [
                   {
-                    data: [9.868, 8.845, 9.028, 8.488, 11.854, 9.518, 6.683, 9.363, 7.278, 7.607, 6.599, 7.482, 8.023, 7.31, 6.933, 7.507, 6.651, 6.542, 8.159, 8.983, 8.79, 8.717, 8.787, 5.812, 6.362, 6.702, 6.059, 7.239, 8.514, 9.015],
+                    data: [9.028, 8.488, 11.854, 9.518, 6.683, 9.363, 7.278, 7.607, 6.599, 7.482, 8.023, 7.31, 6.933, 7.507, 6.651, 6.542, 8.159, 8.983, 8.79, 8.717, 8.787, 5.812, 6.362, 6.702, 6.059, 7.239, 8.514, 9.015, 8.534, 6.503],
                     borderColor: "#C89B3C",
                     borderWidth: 1.5,
                     pointRadius: 2,
@@ -695,24 +695,24 @@ Link to the full story in the comments section. - Facebook</a></li>
       </div>
 
       <div class="px-full">
-        <div class="signal signal-quiet"><div class="signal-head"><span class="badge">No signal</span><span class="muted small">as of 2026-12-30 &middot; 5-day windows, normal range = 1 std dev of own history</span></div><div class="signal-body mono"><div>At least one series is inside its normal 5-day range.</div><div>Composite 5-day change +0.30 (normal range ±1.36) &middot; DXY 5-day change +0.84% (normal range ±0.58%)</div><div>Expected sign +1 (DXY rises with the score) &middot; Realized correlation +0.26 (realized sign +)</div><div>Gold (context) 5-day change: -0.8%</div></div></div>
+        <div class="signal signal-quiet"><div class="signal-head"><span class="badge">No signal</span><span class="muted small">as of 2026-12-31 &middot; 5-day windows, normal range = 1 std dev of own history</span></div><div class="signal-body mono"><div>At least one series is inside its normal 5-day range.</div><div>Composite 5-day change -0.25 (normal range ±1.35) &middot; DXY 5-day change +1.01% (normal range ±0.58%)</div><div>Expected sign +1 (DXY rises with the score) &middot; Realized correlation +0.14 (realized sign +)</div><div>Gold (context) 5-day change: -0.8%</div></div></div>
         <span class="label chart-label">Daily composite vs DXY and Gold (context), last 30 days</span>
-        <div class="px-wrap"><canvas class="px-canvas" id="chart-px-44779"></canvas></div>
+        <div class="px-wrap"><canvas class="px-canvas" id="chart-px-3249"></canvas></div>
         <script>
 (function () {
-  var rollFlags = [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false];
-  var raws = [null, [104.72, 104.84, 105.04, 104.9, null, null, 104.64, 104.74, 104.65, 105.67, 105.51, null, null, 105.92, 105.72, 106.62, 106.05, 106.29, null, null, 106.16, 106.11, 106.37, 106.06, null, null, null, 106.4, 106.81, 107.0], [3627.7, 3679.5, 3770.9, 3783.3, null, null, 3784.8, 3797.1, 3801.8, 3745.8, 3743.7, null, null, 3689.6, 3738.1, 3638.8, 3734.6, 3677.9, null, null, 3635.9, 3607.3, 3618.6, 3646.7, null, null, null, 3603.1, 3564.2, 3533.6]];
+  var rollFlags = [false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false];
+  var raws = [null, [105.04, 104.9, null, null, 104.64, 104.74, 104.65, 105.67, 105.51, null, null, 105.92, 105.72, 106.62, 106.05, 106.29, null, null, 106.16, 106.11, 106.37, 106.06, null, null, null, 106.4, 106.81, 107.0, 107.447, null], [3770.9, 3783.3, null, null, 3784.8, 3797.1, 3801.8, 3745.8, 3743.7, null, null, 3689.6, 3738.1, 3638.8, 3734.6, 3677.9, null, null, 3635.9, 3607.3, 3618.6, 3646.7, null, null, null, 3603.1, 3564.2, 3533.6, 3588.9, null]];
   var units = ["", "%", "%"];
-  new Chart(document.getElementById("chart-px-44779"), {
+  new Chart(document.getElementById("chart-px-3249"), {
     type: "line",
     data: {
-      labels: ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
+      labels: ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
       datasets: [
-        { label: "Composite", data: [9.868, 8.845, 9.028, 8.488, 11.854, 9.518, 6.683, 9.363, 7.278, 7.607, 6.599, 7.482, 8.023, 7.31, 6.933, 7.507, 6.651, 6.542, 8.159, 8.983, 8.79, 8.717, 8.787, 5.812, 6.362, 6.702, 6.059, 7.239, 8.514, 9.015], yAxisID: "yScore", borderColor: "#C89B3C",
+        { label: "Composite", data: [9.028, 8.488, 11.854, 9.518, 6.683, 9.363, 7.278, 7.607, 6.599, 7.482, 8.023, 7.31, 6.933, 7.507, 6.651, 6.542, 8.159, 8.983, 8.79, 8.717, 8.787, 5.812, 6.362, 6.702, 6.059, 7.239, 8.514, 9.015, 8.534, 6.503], yAxisID: "yScore", borderColor: "#C89B3C",
           backgroundColor: "#C89B3C", borderWidth: 1.5, pointRadius: 2, tension: 0.15, fill: false },
-        { label: "DXY", data: [0.0, 0.115, 0.306, 0.172, null, null, -0.076, 0.019, -0.067, 0.907, 0.754, null, null, 1.146, 0.955, 1.814, 1.27, 1.499, null, null, 1.375, 1.327, 1.576, 1.28, null, null, null, 1.604, 1.996, 2.177], yAxisID: "yPrice", borderColor: "#E7E5DE",
+        { label: "DXY", data: [0.0, -0.133, null, null, -0.381, -0.286, -0.371, 0.6, 0.447, null, null, 0.838, 0.647, 1.504, 0.962, 1.19, null, null, 1.066, 1.019, 1.266, 0.971, null, null, null, 1.295, 1.685, 1.866, 2.292, null], yAxisID: "yPrice", borderColor: "#E7E5DE",
           backgroundColor: "#E7E5DE", borderWidth: 1.5, pointRadius: 2, tension: 0.15, spanGaps: true, fill: false },
-        { label: "Gold (context)", data: [0.0, 1.428, 3.947, 4.289, null, null, 4.331, 4.67, 4.799, 3.256, 3.198, null, null, 1.706, 3.043, 0.306, 2.947, 1.384, null, null, 0.226, -0.562, -0.251, 0.524, null, null, null, -0.678, -1.75, -2.594], yAxisID: "yCtx", borderColor: "#7FC8C0",
+        { label: "Gold (context)", data: [0.0, 0.329, null, null, 0.369, 0.695, 0.819, -0.666, -0.721, null, null, -2.156, -0.87, -3.503, -0.963, -2.466, null, null, -3.58, -4.338, -4.039, -3.294, null, null, null, -4.45, -5.481, -6.293, -4.826, null], yAxisID: "yCtx", borderColor: "#7FC8C0",
           backgroundColor: "#7FC8C0", borderWidth: 1.5, borderDash: [5, 3], pointRadius: 2, tension: 0.15,
           spanGaps: true, fill: false },
       ]
@@ -775,13 +775,27 @@ Link to the full story in the comments section. - Facebook</a></li>
     <div class="panel-head"><h2>Daily history</h2></div>
     
         <details class="quarter-group" open>
-          <summary>2026 Q4</summary>
+          <summary>2027 Q1</summary>
           
             <details class="week-group" open>
               <summary>Week of Dec 28 – Jan 03</summary>
               <table class="daily-table">
                 <thead><tr><th>Date</th><th>Middle East Oil Risk</th><th>Macroeconomic Interventions</th><th>Trade Wars & Escalations</th></tr></thead>
-                <tbody><tr><td>2026-12-30</td><td>+20.82 <span class="muted">(n/a)</span></td><td>-9.18 <span class="muted">(n/a)</span></td><td>+9.02 <span class="muted">(n/a)</span></td></tr><tr><td>2026-12-29</td><td>+21.59 <span class="muted">(n/a)</span></td><td>-10.03 <span class="muted">(n/a)</span></td><td>+8.51 <span class="muted">(n/a)</span></td></tr><tr><td>2026-12-28</td><td>+20.91 <span class="muted">(n/a)</span></td><td>-12.36 <span class="muted">(n/a)</span></td><td>+7.24 <span class="muted">(n/a)</span></td></tr></tbody>
+                <tbody><tr><td>2027-01-01</td><td>+18.01 <span class="muted">(n/a)</span></td><td>-11.52 <span class="muted">(n/a)</span></td><td>+6.50 <span class="muted">(n/a)</span></td></tr></tbody>
+              </table>
+            </details>
+            
+        </details>
+        
+
+        <details class="quarter-group">
+          <summary>2026 Q4</summary>
+          
+            <details class="week-group">
+              <summary>Week of Dec 28 – Jan 03</summary>
+              <table class="daily-table">
+                <thead><tr><th>Date</th><th>Middle East Oil Risk</th><th>Macroeconomic Interventions</th><th>Trade Wars & Escalations</th></tr></thead>
+                <tbody><tr><td>2026-12-31</td><td>+16.25 <span class="muted">(n/a)</span></td><td>-12.27 <span class="muted">(n/a)</span></td><td>+8.53 <span class="muted">(n/a)</span></td></tr><tr><td>2026-12-30</td><td>+20.82 <span class="muted">(n/a)</span></td><td>-9.18 <span class="muted">(n/a)</span></td><td>+9.02 <span class="muted">(n/a)</span></td></tr><tr><td>2026-12-29</td><td>+21.59 <span class="muted">(n/a)</span></td><td>-10.03 <span class="muted">(n/a)</span></td><td>+8.51 <span class="muted">(n/a)</span></td></tr><tr><td>2026-12-28</td><td>+20.91 <span class="muted">(n/a)</span></td><td>-12.36 <span class="muted">(n/a)</span></td><td>+7.24 <span class="muted">(n/a)</span></td></tr></tbody>
               </table>
             </details>
             
